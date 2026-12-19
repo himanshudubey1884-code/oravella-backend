@@ -1,0 +1,30 @@
+{
+  "name": "oravella-backend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "tsx watch --env-file-if-exists=.env src/index.ts",
+    "build": "tsc",
+    "start": "node --env-file-if-exists=.env dist/index.js",
+    "typecheck": "tsc --noEmit",
+    "admin": "tsx --env-file-if-exists=.env scripts/create-admin.ts",
+    "backup": "tsx --env-file-if-exists=.env scripts/backup.ts",
+    "test": "tsx --env-file-if-exists=.env --test tests/*.test.ts",
+    "db:start": "node scripts/mysql-local.mjs"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "mysql2": "^3.15.0",
+    "sharp": "^0.35.2",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.16.5",
+    "tsx": "^4.20.0",
+    "typescript": "^5.8.3"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}

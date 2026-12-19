@@ -1,0 +1,1661 @@
+[
+  {
+    "id": "SITE",
+    "title": "Site",
+    "group": "Site settings",
+    "kind": "fields",
+    "data": {
+      "name": "Orvella Salon",
+      "tagline": "Prepare to Experience Luxury Like Never Before",
+      "address": "First Floor, C-48, Block C, Lajpat Nagar II, New Delhi – 110024",
+      "phone": "+91 9582180189",
+      "phoneRaw": "919582180189",
+      "whatsapp": "+91 9217002598",
+      "whatsappRaw": "919217002598",
+      "email": "Orvellasalon@gmail.com",
+      "instagram": "https://www.instagram.com/orvellasalon/",
+      "instagramHandle": "@orvellasalon",
+      "hours": "Mon – Sun — 10:00 AM – 9:00 PM"
+    }
+  },
+  {
+    "id": "MEDIA",
+    "title": "Media",
+    "group": "Site settings",
+    "kind": "fields",
+    "data": {
+      "logo": "asset:@/assets/orvella logo png.png",
+      "logoMark": "asset:@/assets/logo_orvellasalon.PNG",
+      "heroVideo": "asset:@/assets/gemini_generated_video_09873ed2.mp4",
+      "ambientReel": "asset:@/assets/WhatsApp Video 2026-06-29 at 11.33.31 AM (1).mp4",
+      "bridalReel": "asset:@/assets/WhatsApp Video 2026-06-29 at 11.33.31 AM.mp4",
+      "salonLounge": "asset:@/assets/7.png",
+      "salonChandelier": "asset:@/assets/8.png",
+      "salonNails": "asset:@/assets/9.png",
+      "salonLounge2": "asset:@/assets/10.png",
+      "salonExtra1": "asset:@/assets/11.png",
+      "salonExtra2": "asset:@/assets/12.png",
+      "bannerAbout": "asset:@/assets/High-end_website_hero_banner_in_202606301543.jpeg",
+      "bannerBridal": "asset:@/assets/High-end_website_hero_banner_in_202606301543 (3).jpeg",
+      "bannerServices": "asset:@/assets/A_modern,_asymmetric_collage_banner_202606301545.jpeg",
+      "bannerContact": "asset:@/assets/A_clean_and_minimalist_16_9_202606301546.jpeg",
+      "hairReelPrimary": "asset:@/assets/MOV_4315.MOV",
+      "hairReelSecondary": "asset:@/assets/MOV_4303.MOV",
+      "salonReception": "asset:@/assets/High-end_website_hero_banner_in_202606301543.jpeg",
+      "salonRelaxationLounge": "asset:@/assets/10.png",
+      "salonMinimalLuxury": "asset:@/assets/7.png",
+      "salonHairProducts": "asset:@/assets/A_modern,_asymmetric_collage_banner_202606301545.jpeg",
+      "salonNailStudio": "asset:@/assets/9.png",
+      "salonReel1": "asset:@/assets/WhatsApp Video 2026-06-29 at 11.33.31 AM (1).mp4",
+      "salonReel2": "asset:@/assets/WhatsApp Video 2026-06-29 at 11.33.31 AM.mp4",
+      "transformBefore1": "asset:@/assets/transform/7.webp",
+      "transformAfter1": "asset:@/assets/transform/8.webp",
+      "transformBefore2": "asset:@/assets/transform/9.webp",
+      "transformAfter2": "asset:@/assets/transform/10.webp",
+      "transformBefore3": "asset:@/assets/transform/11.webp",
+      "transformAfter3": "asset:@/assets/transform/12.webp"
+    }
+  },
+  {
+    "id": "PAGE_BANNERS",
+    "title": "Page banners",
+    "group": "Site settings",
+    "kind": "fields",
+    "data": {
+      "about": "asset:@/assets/High-end_website_hero_banner_in_202606301543.jpeg",
+      "bridal": "asset:@/assets/High-end_website_hero_banner_in_202606301543 (3).jpeg",
+      "services": "asset:@/assets/A_modern,_asymmetric_collage_banner_202606301545.jpeg",
+      "contact": "asset:@/assets/A_clean_and_minimalist_16_9_202606301546.jpeg"
+    }
+  },
+  {
+    "id": "layout/Navbar",
+    "title": "Navbar",
+    "group": "Layout",
+    "kind": "fields",
+    "data": {
+      "alt1": "Orvella Salon",
+      "text2": "ORVELLA",
+      "text3": "Book Now",
+      "text4": "ORVELLA",
+      "text5": "Book Now"
+    }
+  },
+  {
+    "id": "layout/PreFooterBanner",
+    "title": "Pre footer banner",
+    "group": "Layout",
+    "kind": "fields",
+    "data": {
+      "text1": "“",
+      "text2": "”"
+    }
+  },
+  {
+    "id": "page/home",
+    "title": "Home page",
+    "group": "Page builder",
+    "kind": "page",
+    "data": {
+      "title": "Orvella Salon — Luxury Hair, Skin & Beauty",
+      "description": "Luxury hair, skin and beauty at Orvella Salon, Lajpat Nagar II, New Delhi.",
+      "blocks": []
+    }
+  },
+  {
+    "id": "page/about",
+    "title": "About page",
+    "group": "Page builder",
+    "kind": "page",
+    "data": {
+      "title": "About — Orvella Salon",
+      "description": "Luxury hair, skin and beauty at Orvella Salon, Lajpat Nagar II, New Delhi.",
+      "blocks": []
+    }
+  },
+  {
+    "id": "page/services",
+    "title": "Services page",
+    "group": "Page builder",
+    "kind": "page",
+    "data": {
+      "title": "Services — Orvella Salon",
+      "description": "Luxury hair, skin and beauty at Orvella Salon, Lajpat Nagar II, New Delhi.",
+      "blocks": []
+    }
+  },
+  {
+    "id": "page/bridal",
+    "title": "Bridal page",
+    "group": "Page builder",
+    "kind": "page",
+    "data": {
+      "title": "Bridal — Orvella Salon",
+      "description": "Luxury hair, skin and beauty at Orvella Salon, Lajpat Nagar II, New Delhi.",
+      "blocks": []
+    }
+  },
+  {
+    "id": "page/gallery",
+    "title": "Gallery page",
+    "group": "Page builder",
+    "kind": "page",
+    "data": {
+      "title": "Gallery — Orvella Salon",
+      "description": "Luxury hair, skin and beauty at Orvella Salon, Lajpat Nagar II, New Delhi.",
+      "blocks": []
+    }
+  },
+  {
+    "id": "page/contact",
+    "title": "Contact page",
+    "group": "Page builder",
+    "kind": "page",
+    "data": {
+      "title": "Contact — Orvella Salon",
+      "description": "Luxury hair, skin and beauty at Orvella Salon, Lajpat Nagar II, New Delhi.",
+      "blocks": []
+    }
+  },
+  {
+    "id": "BOOKING_SERVICES",
+    "title": "Appointment service options",
+    "group": "Collections",
+    "kind": "collection",
+    "data": [
+      {
+        "id": "hair",
+        "label": "Hair Cut & Styling",
+        "tagline": "Shape, movement & a finish you'll love",
+        "duration": "60–90 min"
+      },
+      {
+        "id": "color",
+        "label": "Hair Coloring",
+        "tagline": "Balayage, highlights & dimensional colour",
+        "duration": "2–3 hrs"
+      },
+      {
+        "id": "keratin",
+        "label": "Keratin Treatment",
+        "tagline": "Smoothing rituals with lasting shine",
+        "duration": "2–4 hrs"
+      },
+      {
+        "id": "botox",
+        "label": "Hair Botox",
+        "tagline": "Deep repair for soft, supple hair",
+        "duration": "90 min"
+      },
+      {
+        "id": "skincare",
+        "label": "Advanced Skincare",
+        "tagline": "Facials tailored to your skin",
+        "duration": "60–90 min"
+      },
+      {
+        "id": "makeup",
+        "label": "Makeup Artistry",
+        "tagline": "From soft glam to editorial finish",
+        "duration": "60–120 min"
+      },
+      {
+        "id": "nails",
+        "label": "Nail Services",
+        "tagline": "Manicure, gel & considered nail art",
+        "duration": "45–90 min"
+      },
+      {
+        "id": "bridal",
+        "label": "Bridal Package",
+        "tagline": "Your day, orchestrated with care",
+        "duration": "Half / full day"
+      }
+    ]
+  },
+  {
+    "id": "section/bridal/hero",
+    "title": "Bridal · 01 · Hero",
+    "group": "Bridal",
+    "kind": "section",
+    "data": {
+      "copy": {
+        "text1": "Bridal Studio · By Orvella",
+        "text2": "For your",
+        "text3": "most",
+        "text4": "beautiful chapter.",
+        "text5": "A bridal studio inside Orvella — for the woman who wants to feel recognisably herself on the most photographed day of her life.",
+        "text6": "Book Consultation",
+        "text7": "View Packages"
+      },
+      "image": "asset:@/assets/High-end_website_hero_banner_in_202606301543 (3).jpeg",
+      "marquee": "Bridal · Engagement · Mehendi · Sangeet · Wedding · Reception · "
+    }
+  },
+  {
+    "id": "section/bridal/quote",
+    "title": "Bridal · 02 · Bridal quote",
+    "group": "Bridal",
+    "kind": "section",
+    "data": {
+      "copy": {
+        "text8": "— Orvella Bridal Studio"
+      },
+      "editorial": {
+        "quote": "She did not need to be perfect. She needed to feel like herself, only luminous."
+      }
+    }
+  },
+  {
+    "id": "section/bridal/packages",
+    "title": "Bridal · 03 · Packages",
+    "group": "Bridal",
+    "kind": "section",
+    "data": {
+      "copy": {
+        "text9": "Curated Packages",
+        "text10": "A package for every ",
+        "text11": "chapter",
+        "text12": "Most chosen",
+        "text13": "Enquire"
+      },
+      "items": [
+        {
+          "name": "The Engagement",
+          "price": "₹28,000",
+          "description": "A soft, luminous introduction. Hair, makeup, and a pre-event skin ritual.",
+          "includes": [
+            "Skin prep facial (1 session)",
+            "HD airbrush makeup",
+            "Hair styling",
+            "Draping assistance"
+          ]
+        },
+        {
+          "name": "The Wedding",
+          "price": "₹65,000",
+          "accent": true,
+          "description": "Our signature bridal experience. Two events, full skin prep, and a dedicated artist.",
+          "includes": [
+            "3-session skin prep ritual",
+            "Full bridal HD makeup",
+            "Hair styling + accessories",
+            "Saree / lehenga draping",
+            "Trial session included"
+          ]
+        },
+        {
+          "name": "The Heritage",
+          "price": "₹1,20,000",
+          "description": "Three to four events. Multi-day care across pre-bridal, mehendi, sangeet, and wedding.",
+          "includes": [
+            "5-session skin & hair prep",
+            "Dedicated lead artist + assistant",
+            "On-location service",
+            "All event looks designed in advance",
+            "Family touch-ups included"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "section/bridal/gallery",
+    "title": "Bridal · 04 · Gallery",
+    "group": "Bridal",
+    "kind": "section",
+    "data": {
+      "copy": {
+        "text14": "Bridal Gallery",
+        "text15": "Brides we have ",
+        "text16": "dressed"
+      },
+      "items": [
+        {
+          "image": "asset:@/assets/10.png",
+          "span": "col-span-2 row-span-2"
+        },
+        {
+          "image": "asset:@/assets/8.png",
+          "span": ""
+        },
+        {
+          "image": "asset:@/assets/9.png",
+          "span": ""
+        },
+        {
+          "image": "asset:@/assets/10.png",
+          "span": "col-span-2"
+        },
+        {
+          "image": "asset:@/assets/8.png",
+          "span": ""
+        },
+        {
+          "image": "asset:@/assets/9.png",
+          "span": ""
+        }
+      ]
+    }
+  },
+  {
+    "id": "section/bridal/process",
+    "title": "Bridal · 05 · Process",
+    "group": "Bridal",
+    "kind": "section",
+    "data": {
+      "copy": {
+        "text17": "The Process",
+        "text18": "How we work with ",
+        "text19": "you"
+      },
+      "items": [
+        {
+          "step": "01",
+          "title": "Consultation",
+          "copy": "We meet, we listen. Mood boards, dates, expectations — and a skin and hair reading."
+        },
+        {
+          "step": "02",
+          "title": "Prep Rituals",
+          "copy": "Skin and hair are prepared across multiple sessions in the weeks leading up to your day."
+        },
+        {
+          "step": "03",
+          "title": "Trial Session",
+          "copy": "A full trial of your bridal look, photographed in natural and warm light."
+        },
+        {
+          "step": "04",
+          "title": "The Day",
+          "copy": "An unhurried morning. Your dedicated artist. Quiet music. And a flawless finish."
+        }
+      ]
+    }
+  },
+  {
+    "id": "section/about/hero",
+    "title": "About · 01 · Hero",
+    "group": "About",
+    "kind": "section",
+    "data": {
+      "copy": {
+        "text1": "Our Story",
+        "text2": "Crafted",
+        "text3": "with",
+        "text4": "passion.",
+        "text5": "Orvella is a love letter to slow beauty — a salon designed around how it feels to be unhurried, listened to, and quietly transformed."
+      },
+      "image": "asset:@/assets/High-end_website_hero_banner_in_202606301543.jpeg",
+      "marquee": "Quiet · Considered · Crafted · Considered · Quiet · "
+    }
+  },
+  {
+    "id": "section/about/story",
+    "title": "About · 02 · Our story",
+    "group": "About",
+    "kind": "section",
+    "data": {
+      "editorial": {
+        "story": "We built Orvella for people who notice the details. The light. The textures. The quiet. We do not believe beauty has to shout to be felt."
+      }
+    }
+  },
+  {
+    "id": "section/about/stats",
+    "title": "About · 03 · Statistics",
+    "group": "About",
+    "kind": "section",
+    "data": {
+      "copy": {
+        "text6": "0"
+      },
+      "items": [
+        {
+          "n": 7,
+          "label": "Years of craft"
+        },
+        {
+          "n": 500,
+          "label": "Happy clients"
+        },
+        {
+          "n": 120,
+          "label": "Bridal stories"
+        },
+        {
+          "n": 24,
+          "label": "Expert artists"
+        }
+      ]
+    }
+  },
+  {
+    "id": "section/about/journey",
+    "title": "About · 04 · Journey",
+    "group": "About",
+    "kind": "section",
+    "data": {
+      "copy": {
+        "text7": "The Journey",
+        "text8": "From one chair, to an ",
+        "text9": "atelier"
+      },
+      "items": [
+        {
+          "year": "2018",
+          "title": "A quiet beginning",
+          "copy": "Orvella was born in a small studio in Lajpat Nagar with one chair, one mirror, and one belief — beauty should never feel rushed."
+        },
+        {
+          "year": "2020",
+          "title": "Our atelier",
+          "copy": "We moved into our current home: a softly lit, hand-finished space designed around the way light moves through the room."
+        },
+        {
+          "year": "2022",
+          "title": "The Bridal Studio",
+          "copy": "We launched a dedicated bridal wing — a private suite for brides who wanted their morning unhurried and entirely their own."
+        },
+        {
+          "year": "2024",
+          "title": "Beyond the chair",
+          "copy": "Skincare, advanced facials, and a fully extended menu of treatments — all delivered with the same quiet care."
+        }
+      ]
+    }
+  },
+  {
+    "id": "section/about/values",
+    "title": "About · 05 · Values",
+    "group": "About",
+    "kind": "section",
+    "data": {
+      "copy": {
+        "text10": "What We Believe"
+      },
+      "items": [
+        {
+          "num": "01",
+          "title": "Quiet luxury",
+          "copy": "Nothing loud. Nothing rushed. A space that lets you exhale."
+        },
+        {
+          "num": "02",
+          "title": "Considered craft",
+          "copy": "Every cut, colour, and finish is the product of careful listening and confident hands."
+        },
+        {
+          "num": "03",
+          "title": "Honest counsel",
+          "copy": "We will tell you what works for you — not what is fashionable this season."
+        }
+      ]
+    }
+  },
+  {
+    "id": "section/about/team",
+    "title": "About · 07 · Team",
+    "group": "About",
+    "kind": "section",
+    "data": {
+      "copy": {
+        "text12": "The Atelier",
+        "text13": "Meet our ",
+        "text14": "team",
+        "text15": "Meet us in person"
+      },
+      "items": [
+        {
+          "name": "Aanya Mehra",
+          "role": "Founder & Creative Director",
+          "image": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=600&auto=format&fit=crop"
+        },
+        {
+          "name": "Ishaan Kapoor",
+          "role": "Senior Stylist · Colour",
+          "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&auto=format&fit=crop"
+        },
+        {
+          "name": "Riya Sharma",
+          "role": "Lead Bridal Artist",
+          "image": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=600&auto=format&fit=crop"
+        },
+        {
+          "name": "Vikram Singh",
+          "role": "Skin Therapist",
+          "image": "https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?w=600&auto=format&fit=crop"
+        }
+      ]
+    }
+  },
+  {
+    "id": "section/about/interlude",
+    "title": "About · 06 · Image & quote",
+    "group": "About",
+    "kind": "section",
+    "data": {
+      "copy": {
+        "text11": "\"The space, the products, the people — every detail is intentional.\""
+      },
+      "image": "asset:@/assets/8.png"
+    }
+  },
+  {
+    "id": "section/services/hero",
+    "title": "Services · 01 · Hero",
+    "group": "Services",
+    "kind": "section",
+    "data": {
+      "copy": {
+        "text1": "The Atelier Menu",
+        "text2": "Every service,",
+        "text3": "an experience.",
+        "text4": "A complete edit of hair, colour, skin, makeup, and nail services — each delivered with the same quiet precision and unhurried care."
+      },
+      "images": [
+        "asset:@/assets/A_modern,_asymmetric_collage_banner_202606301545.jpeg",
+        "asset:@/assets/8.png",
+        "asset:@/assets/10.png",
+        "asset:@/assets/9.png",
+        "asset:@/assets/7.png",
+        "asset:@/assets/11.png",
+        "asset:@/assets/High-end_website_hero_banner_in_202606301543.jpeg"
+      ],
+      "marquee": "Hair · Colour · Keratin · Skincare · Makeup · Nails · Bridal · "
+    }
+  },
+  {
+    "id": "section/services/menu",
+    "title": "Services · 02 · Service menu",
+    "group": "Services",
+    "kind": "section",
+    "data": {
+      "copy": {
+        "text5": "0",
+        "text6": "0",
+        "text7": "Book this service"
+      },
+      "items": [
+        {
+          "id": "hair",
+          "title": "Hair",
+          "tagline": "Precision cuts. Editorial styling.",
+          "copy": "Every cut begins with a quiet conversation. We listen, study the way your hair falls, and craft a shape that grows out beautifully.",
+          "image": "asset:@/assets/8.png",
+          "items": [
+            {
+              "name": "Signature Haircut",
+              "price": "₹1,800",
+              "detail": "Consultation, precision cut, and a tailored finish with professional styling products suited to your hair type."
+            },
+            {
+              "name": "Creative Director Cut",
+              "price": "₹3,200",
+              "detail": "A senior stylist shapes your look with advanced technique — ideal for transformative cuts and editorial silhouettes."
+            },
+            {
+              "name": "Blow Dry & Styling",
+              "price": "₹1,200",
+              "detail": "Wash, blow-dry, and finish with heat styling — smooth, voluminous, or softly waved to your preference."
+            },
+            {
+              "name": "Hair Spa Ritual",
+              "price": "₹2,400",
+              "detail": "Deep-conditioning mask, scalp massage, and steam infusion to restore shine, softness, and manageability."
+            },
+            {
+              "name": "Scalp Detox Treatment",
+              "price": "₹1,800",
+              "detail": "Clarifying cleanse and scalp therapy to remove buildup, rebalance oil, and refresh the roots."
+            }
+          ]
+        },
+        {
+          "id": "colour",
+          "title": "Colour",
+          "tagline": "Light, dimension, intention.",
+          "copy": "From whisper-soft balayage to high-impact fashion tones, every formula is hand-mixed for your skin, your eyes, your story.",
+          "image": "asset:@/assets/10.png",
+          "items": [
+            {
+              "name": "Global Colour",
+              "price": "₹3,800",
+              "detail": "Full-head permanent or demi colour with bond-protecting care and a gloss finish."
+            },
+            {
+              "name": "Root Touch-Up",
+              "price": "₹2,200",
+              "detail": "Targeted regrowth coverage blended seamlessly into your existing tone."
+            },
+            {
+              "name": "Balayage / Ombré",
+              "price": "₹6,500",
+              "detail": "Hand-painted lightening for natural dimension — customised placement and tone."
+            },
+            {
+              "name": "Highlights — Full Head",
+              "price": "₹7,200",
+              "detail": "Foil or babylight technique for brightness and depth across the full head."
+            },
+            {
+              "name": "Toner & Gloss",
+              "price": "₹2,000",
+              "detail": "Refreshes tone, adds mirror shine, and extends the life of your colour between visits."
+            }
+          ]
+        },
+        {
+          "id": "keratin",
+          "title": "Keratin & Botox",
+          "tagline": "Restorative smoothing rituals.",
+          "copy": "Editorial-grade smoothing treatments that respect the integrity of your hair while delivering glass-like shine and effortless movement.",
+          "image": "asset:@/assets/7.png",
+          "items": [
+            {
+              "name": "Brazilian Keratin",
+              "price": "₹8,500",
+              "detail": "Long-lasting frizz control and smoothness with formaldehyde-free formulas where possible."
+            },
+            {
+              "name": "Hair Botox",
+              "price": "₹6,500",
+              "detail": "Intensive repair treatment that fills porosity and restores supple, reflective hair."
+            },
+            {
+              "name": "Cysteine Smoothing",
+              "price": "₹7,200",
+              "detail": "Gentle amino-acid smoothing for softer texture without heavy flatness."
+            },
+            {
+              "name": "Olaplex Stand-Alone",
+              "price": "₹2,500",
+              "detail": "Bond-rebuilding treatment to strengthen hair before or after chemical services."
+            }
+          ]
+        },
+        {
+          "id": "skin",
+          "title": "Advanced Skincare",
+          "tagline": "Facials engineered for your skin.",
+          "copy": "Clinical-grade facials, hydrafacial protocols, and bespoke peels — every treatment begins with a consultation and a skin reading.",
+          "image": "asset:@/assets/9.png",
+          "items": [
+            {
+              "name": "Signature Facial",
+              "price": "₹3,200",
+              "detail": "Cleanse, exfoliate, extractions if needed, mask, and massage tailored to your skin type."
+            },
+            {
+              "name": "HydraFacial Pro",
+              "price": "₹5,500",
+              "detail": "Multi-step hydradermabrasion for deep cleanse, peel, extraction, and serum infusion."
+            },
+            {
+              "name": "Brightening Peel",
+              "price": "₹4,800",
+              "detail": "Professional peel to even tone, soften pigmentation, and refine texture."
+            },
+            {
+              "name": "Eye Lift Ritual",
+              "price": "₹1,800",
+              "detail": "Targeted treatment for the delicate eye area — de-puff, brighten, and smooth fine lines."
+            }
+          ]
+        },
+        {
+          "id": "makeup",
+          "title": "Makeup Artistry",
+          "tagline": "From soft glow to high editorial.",
+          "copy": "Whether it's a quiet dinner or the cover of your story, our artists translate your mood into a finish that photographs flawlessly.",
+          "image": "asset:@/assets/8.png",
+          "items": [
+            {
+              "name": "Day / Soft Glam",
+              "price": "₹3,500",
+              "detail": "Natural, polished makeup for everyday events — skin-first with soft definition."
+            },
+            {
+              "name": "Evening / Party",
+              "price": "₹5,500",
+              "detail": "Elevated glam with richer colour, contour, and long-wear products for events."
+            },
+            {
+              "name": "HD Airbrush",
+              "price": "₹7,500",
+              "detail": "Flawless airbrush base for photography, film, and occasions that demand perfection."
+            },
+            {
+              "name": "Editorial Makeup",
+              "price": "₹9,500",
+              "detail": "High-fashion creative looks for shoots, runway, and statement occasions."
+            }
+          ]
+        },
+        {
+          "id": "nails",
+          "title": "Nails & Hands",
+          "tagline": "Detailed. Considered. Lasting.",
+          "copy": "From a clean classic manicure to architectural nail-art, every set is finished with hand massage and warm towel ceremony.",
+          "image": "asset:@/assets/9.png",
+          "items": [
+            {
+              "name": "Classic Manicure",
+              "price": "₹800",
+              "detail": "Nail shaping, cuticle care, hand massage, and polish of your choice."
+            },
+            {
+              "name": "Gel Manicure",
+              "price": "₹1,400",
+              "detail": "Long-wear gel colour with prep, cure, and a high-shine chip-resistant finish."
+            },
+            {
+              "name": "Spa Pedicure",
+              "price": "₹1,200",
+              "detail": "Soak, exfoliation, callus care, massage, and polish — finished with warm towels."
+            },
+            {
+              "name": "Nail Art — Per Nail",
+              "price": "₹150",
+              "detail": "Custom art, accents, or French details added to any manicure or gel service."
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "section/contact/hero",
+    "title": "Contact · 01 · Hero",
+    "group": "Contact",
+    "kind": "section",
+    "data": {
+      "copy": {
+        "text1": "Get In Touch",
+        "text2": "Let's create",
+        "text3": "something",
+        "text4": "beautiful.",
+        "text5": "Reach us by phone, WhatsApp, or the form below — and our team will personally confirm your appointment."
+      },
+      "image": "asset:@/assets/A_clean_and_minimalist_16_9_202606301546.jpeg",
+      "marquee": "Book Now · WhatsApp Us · Visit Lajpat Nagar · "
+    }
+  },
+  {
+    "id": "section/contact/form",
+    "title": "Contact · 02 · Appointment form",
+    "group": "Contact",
+    "kind": "section",
+    "data": {
+      "copy": {
+        "text6": "Send a Note",
+        "text7": "Book your ",
+        "text8": "appointment",
+        "label9": "Your name",
+        "label10": "Phone",
+        "label11": "Service of interest",
+        "placeholder12": "Hair, colour, bridal…",
+        "label13": "Preferred date",
+        "text14": "Message",
+        "text15": "Request appointment ",
+        "text16": "Request received. Our team will contact you to confirm."
+      }
+    }
+  },
+  {
+    "id": "section/contact/details",
+    "title": "Contact · 03 · Contact details & hours",
+    "group": "Contact",
+    "kind": "section",
+    "data": {
+      "copy": {
+        "text17": "Visit · Call · Write",
+        "label18": "Atelier",
+        "label19": "Phone",
+        "label20": "WhatsApp",
+        "label21": "Email",
+        "label22": "Instagram",
+        "label23": "Opening hours",
+        "text24": " WhatsApp Now",
+        "text25": " Call"
+      },
+      "hours": [
+        {
+          "day": "Monday — Friday",
+          "time": "10:00 — 20:00"
+        },
+        {
+          "day": "Saturday",
+          "time": "10:00 — 21:00"
+        },
+        {
+          "day": "Sunday",
+          "time": "11:00 — 19:00"
+        }
+      ],
+      "details": {
+        "name": "Orvella Salon",
+        "tagline": "Prepare to Experience Luxury Like Never Before",
+        "address": "First Floor, C-48, Block C, Lajpat Nagar II, New Delhi – 110024",
+        "phone": "+91 9582180189",
+        "phoneRaw": "919582180189",
+        "whatsapp": "+91 9217002598",
+        "whatsappRaw": "919217002598",
+        "email": "Orvellasalon@gmail.com",
+        "instagram": "https://www.instagram.com/orvellasalon/",
+        "instagramHandle": "@orvellasalon",
+        "hours": "Mon – Sun — 10:00 AM – 9:00 PM"
+      }
+    }
+  },
+  {
+    "id": "section/contact/map",
+    "title": "Contact · 04 · Location map",
+    "group": "Contact",
+    "kind": "section",
+    "data": {
+      "copy": {
+        "title26": "Orvella Salon location"
+      },
+      "address": "Lajpat Nagar II, New Delhi"
+    }
+  },
+  {
+    "id": "section/home/hero",
+    "title": "Home · 01 · Hero",
+    "group": "Home",
+    "kind": "section",
+    "data": {
+      "copy": {
+        "text1": "Where luxury meets beauty",
+        "text2": "The art of",
+        "text3": "Timeless",
+        "text4": "Beauty",
+        "text5": "Bespoke hair, skin, makeup and aesthetic experiences crafted by award-winning artists in an atmosphere of elegance.",
+        "text6": "Book your experience",
+        "text7": "Luxury consultation",
+        "text8": "Scroll to explore"
+      },
+      "media": {
+        "heroVideo": "asset:@/assets/gemini_generated_video_09873ed2.mp4",
+        "salonChandelier": "asset:@/assets/8.png"
+      }
+    }
+  },
+  {
+    "id": "section/home/intro",
+    "title": "Home · 02 · About the salon",
+    "group": "Home",
+    "kind": "section",
+    "data": {
+      "copy": {
+        "text1": "About Orvella",
+        "text2": "Orvella Salon is a premium unisex hair destination in the heart of Lajpat Nagar II — one chair for her, one for him, the same uncompromising standard for both. From precision cuts to colour correction and keratin therapy, every service is led by stylists trained on the same craft, in a space designed to feel as considered as the work itself.",
+        "text3": "Explore The Salon →"
+      },
+      "collage": [
+        {
+          "src": "asset:@/assets/High-end_website_hero_banner_in_202606301543.jpeg",
+          "alt": "Orvella Salon reception and styling wall",
+          "pos": "object-[50%_20%]",
+          "offset": "md:-translate-y-10"
+        },
+        {
+          "src": "asset:@/assets/10.png",
+          "alt": "Backwash and relaxation lounge",
+          "pos": "object-[50%_10%]",
+          "offset": "md:translate-y-8"
+        },
+        {
+          "src": "asset:@/assets/7.png",
+          "alt": "Waiting lounge seating",
+          "pos": "object-[50%_15%]",
+          "offset": "md:-translate-y-4"
+        }
+      ],
+      "slides": [
+        {
+          "src": "asset:@/assets/A_modern,_asymmetric_collage_banner_202606301545.jpeg",
+          "alt": "Premium professional hair care shelf"
+        },
+        {
+          "src": "asset:@/assets/8.png",
+          "alt": "Crystal chandelier detail"
+        },
+        {
+          "src": "asset:@/assets/9.png",
+          "alt": "Nail extension studio corner"
+        }
+      ],
+      "headline": "A unisex hair studio built for every kind of confidence."
+    }
+  },
+  {
+    "id": "section/home/salon",
+    "title": "Home · 03 · Salon showcase",
+    "group": "Home",
+    "kind": "section",
+    "data": {
+      "copy": {
+        "text1": "Inside The Salon",
+        "text2": "Every detail, considered",
+        "text3": "twice.",
+        "text4": "Watch The Space",
+        "text5": "Two minutes inside",
+        "text6": "Orvella.",
+        "text7": "Walk through the wash bar, the styling floor, and the light we calibrate for colour work — the same rooms you will sit in on your first visit.",
+        "text8": "Tap unmute on either reel. Videos play automatically as you scroll.",
+        "text9": "Beyond Hair",
+        "text10": "A dedicated nail extension studio, for the days you want the full reset.",
+        "text11": "Gel extensions, structured manicures, and nail art in a quiet corner of the salon — finished with the same care and hygiene standards as everything else we do."
+      },
+      "features": [
+        {
+          "eyebrow": "01 — Product Philosophy",
+          "title": "Salon-grade care,",
+          "accent": "every wash.",
+          "copy": "We stock only professional lines trusted by working stylists — nourishing shampoos, bond-repair masks and colour-safe formulas chosen for how they perform, not how they photograph.",
+          "detail": "Every product on our shelves is selected by the team that uses it daily: Olaplex for repair, Kérastase for nourishment, and colour-protect ranges for clients who refresh their tone often. We patch-test, we explain the routine, and we send you home with exactly what your hair needs — nothing more.",
+          "img": "asset:@/assets/A_modern,_asymmetric_collage_banner_202606301545.jpeg",
+          "alt": "Shelves of premium professional hair care products",
+          "pos": "object-[50%_30%]"
+        },
+        {
+          "eyebrow": "02 — The Wash Bar",
+          "title": "A pause,",
+          "accent": "before the work begins.",
+          "copy": "Reclining backwash chairs and a warm-lit product wall turn the first step of any service into a moment of quiet — the ritual that sets the tone for everything after.",
+          "detail": "The wash bar is where your appointment actually starts. Heated basins, scalp massage, and a product consultation happen before scissors or colour touch your hair. It is deliberate — we believe great results begin with how you are cared for in the first ten minutes.",
+          "img": "asset:@/assets/10.png",
+          "alt": "Relaxation lounge with backwash chairs",
+          "pos": "object-[50%_25%]"
+        },
+        {
+          "eyebrow": "03 — Ambience",
+          "title": "Light that",
+          "accent": "flatters, not flattens.",
+          "copy": "Crystal fixtures and warm wood panelling were chosen deliberately — true-to-life colour under the lights that matter most, and a room that photographs as good as it feels.",
+          "detail": "Lighting at Orvella is calibrated for colour work: warm enough to feel inviting, bright enough to read tone accurately at the mirror. Wood accents, burgundy seating, and soft reflections off crystal fixtures create a space that feels intimate without feeling cramped.",
+          "img": "asset:@/assets/8.png",
+          "alt": "Crystal chandelier detail",
+          "pos": "object-[50%_35%]"
+        },
+        {
+          "eyebrow": "04 — The Lounge",
+          "title": "Minimal by design,",
+          "accent": "generous by nature.",
+          "copy": "A calm waiting room with tufted seating and soft daylight — for the ten minutes before your name is called, or the coffee you didn't expect to be offered.",
+          "detail": "We kept the lounge uncluttered on purpose: comfortable seating, natural light, and a quiet corner to take a call or flip through a lookbook. Whether you are in for a quick trim or a three-hour bridal trial, the wait should feel like part of the experience — not an afterthought.",
+          "img": "asset:@/assets/7.png",
+          "alt": "Minimal luxury waiting lounge",
+          "pos": "object-[50%_30%]"
+        }
+      ],
+      "media": {
+        "salonChandelier": "asset:@/assets/8.png",
+        "salonHairProducts": "asset:@/assets/A_modern,_asymmetric_collage_banner_202606301545.jpeg",
+        "salonLounge": "asset:@/assets/7.png",
+        "salonMinimalLuxury": "asset:@/assets/7.png",
+        "salonNailStudio": "asset:@/assets/9.png",
+        "salonReel1": "asset:@/assets/WhatsApp Video 2026-06-29 at 11.33.31 AM (1).mp4",
+        "salonReel2": "asset:@/assets/WhatsApp Video 2026-06-29 at 11.33.31 AM.mp4",
+        "salonRelaxationLounge": "asset:@/assets/10.png"
+      }
+    }
+  },
+  {
+    "id": "section/home/services",
+    "title": "Home · 04 · Services",
+    "group": "Home",
+    "kind": "section",
+    "data": {
+      "copy": {
+        "text1": "Our Craft",
+        "text2": "A complete ",
+        "text3": "edit",
+        "text4": " of luxury services.",
+        "text5": "View All →",
+        "text6": "Swipe to explore →",
+        "text7": "0",
+        "text8": "Explore →"
+      },
+      "services": [
+        {
+          "id": "hair",
+          "slug": "hair",
+          "title": "Hair Services",
+          "short": "Precision cuts. Editorial styling.",
+          "longDescription": "From precision cuts to creative styling, our hair artists shape looks around your face, your hair, and your life — never a template. Every appointment begins with a consultation and ends with a finish you can recreate at home.",
+          "image": "asset:@/assets/8.png",
+          "whatsappMessage": "Hello Orvella, I would like to book a Hair Service."
+        },
+        {
+          "id": "color",
+          "slug": "color",
+          "title": "Hair Coloring & Highlights",
+          "short": "Balayage, highlights, dimensional colour.",
+          "longDescription": "Balayage, highlights, global colour, and corrections — done with premium, hair-kind formulas. We design tones that grow out beautifully and suit your skin, so your colour always looks intentional.",
+          "image": "asset:@/assets/7.png",
+          "whatsappMessage": "Hello Orvella, I would like to book Hair Coloring & Highlights."
+        },
+        {
+          "id": "keratin",
+          "slug": "keratin",
+          "title": "Keratin & Botox Treatments",
+          "short": "Restorative smoothing treatments.",
+          "longDescription": "Smooth frizz, restore shine, and bring damaged hair back to life with our keratin and hair-botox treatments. Results that last for months and make every morning effortless.",
+          "image": "asset:@/assets/10.png",
+          "whatsappMessage": "Hello Orvella, I would like to book a Keratin / Botox Treatment."
+        },
+        {
+          "id": "skin",
+          "slug": "skin",
+          "title": "Advanced Skincare",
+          "short": "Facials engineered for your skin.",
+          "longDescription": "Targeted facials and skin therapies built around your skin's real needs. Clinical-grade products, gentle technique, and a deeply relaxing ritual that leaves you glowing.",
+          "image": "asset:@/assets/9.png",
+          "whatsappMessage": "Hello Orvella, I would like to book an Advanced Skincare facial."
+        },
+        {
+          "id": "makeup",
+          "slug": "makeup",
+          "title": "Makeup Artistry",
+          "short": "From soft glow to high editorial.",
+          "longDescription": "Soft glam, no-makeup makeup, or full editorial — our artists build a look that photographs beautifully and lasts all day. Perfect for events, shoots, and celebrations.",
+          "image": "asset:@/assets/11.png",
+          "whatsappMessage": "Hello Orvella, I would like to book Makeup Artistry."
+        },
+        {
+          "id": "nails",
+          "slug": "nails",
+          "title": "Nail Services",
+          "short": "Manicures, gels, and nail art.",
+          "longDescription": "Manicures, pedicures, gel extensions, and nail art finished with care and precision. A polished detail that completes every look.",
+          "image": "asset:@/assets/12.png",
+          "whatsappMessage": "Hello Orvella, I would like to book a Nail Service."
+        },
+        {
+          "id": "bridal",
+          "slug": "bridal",
+          "title": "Bridal Packages",
+          "short": "Curated packages for your day.",
+          "longDescription": "Full bridal experiences — makeup, hair, draping, and pre-bridal care — designed around your story and your day. Explore our dedicated Bridal Studio.",
+          "image": "asset:@/assets/10.png",
+          "whatsappMessage": "Hello Orvella, I would like to know about Bridal Packages.",
+          "href": "/bridal"
+        }
+      ]
+    }
+  },
+  {
+    "id": "section/home/quote",
+    "title": "Home · 05 · Quote & film",
+    "group": "Home",
+    "kind": "section",
+    "data": {
+      "copy": {
+        "text1": "“",
+        "text2": "The Orvella Philosophy",
+        "text3": "— Orvella Salon"
+      },
+      "quote": "Beauty is the illumination of your soul.",
+      "quote_accent": "illumination",
+      "support": "In our salon, time slows. Every visit is a quiet ritual — consult, craft, reveal. You leave not only looking exquisite, but carrying a luminosity that is entirely your own.",
+      "location": "Lajpat Nagar II · New Delhi",
+      "media": {
+        "ambientReel": "asset:@/assets/WhatsApp Video 2026-06-29 at 11.33.31 AM (1).mp4",
+        "salonChandelier": "asset:@/assets/8.png"
+      }
+    }
+  },
+  {
+    "id": "section/home/transformations",
+    "title": "Home · 06 · Transformations",
+    "group": "Home",
+    "kind": "section",
+    "data": {
+      "copy": {
+        "text1": "Before",
+        "text2": "After",
+        "text3": "Before & After",
+        "text4": "Slide to compare",
+        "text5": "Before & After",
+        "text6": "See the ",
+        "text7": "Difference",
+        "text8": "Each panel compares your look before and after treatment. Watch the reveal unfold — then drag to explore every result yourself.",
+        "text9": "Slide to compare"
+      },
+      "transformations": [
+        {
+          "before": "asset:@/assets/transform/7.webp",
+          "after": "asset:@/assets/transform/8.webp",
+          "label": "Colour & Cut"
+        },
+        {
+          "before": "asset:@/assets/transform/9.webp",
+          "after": "asset:@/assets/transform/10.webp",
+          "label": "Bridal Glam"
+        },
+        {
+          "before": "asset:@/assets/transform/11.webp",
+          "after": "asset:@/assets/transform/12.webp",
+          "label": "Keratin Smooth"
+        }
+      ]
+    }
+  },
+  {
+    "id": "section/home/instagram",
+    "title": "Home · 07 · Instagram",
+    "group": "Home",
+    "kind": "section",
+    "data": {
+      "copy": {
+        "text1": "Follow Our Story",
+        "text2": "Life at ",
+        "text3": "Orvella",
+        "text4": "Step inside our world on Instagram — real clients, real results, and the quiet craft behind every visit.",
+        "text5": "Follow",
+        "text6": "Message",
+        "text7": "Follow",
+        "text8": "Message",
+        "text9": "posts",
+        "text10": "followers",
+        "text11": "following",
+        "label12": "Posts",
+        "label13": "Reels",
+        "label14": "Tagged",
+        "text15": "No Photos",
+        "text16": "When people tag ",
+        "text17": " in photos, they'll appear here."
+      },
+      "ig_profile": {
+        "handle": "orvellasalon",
+        "verified": true,
+        "name": "Orvella Salon | Luxury Hair & Beauty Salon",
+        "bio": [
+          "Find Your Radiance @orvellasalon ✨",
+          "Hair | Skin | Nails | Bridal & Makeup Experts",
+          "📞 9582180189, 9217270189",
+          "📍 Lajpat Nagar II, New Delhi"
+        ],
+        "link": "linktr.ee/orvellasalon",
+        "linkUrl": "https://www.instagram.com/orvellasalon/",
+        "stats": {
+          "posts": "9",
+          "followers": "211",
+          "following": "0"
+        },
+        "highlights": [
+          {
+            "label": "Colour",
+            "cover": "asset:@/assets/8.png"
+          },
+          {
+            "label": "Men's",
+            "cover": "asset:@/assets/9.png"
+          },
+          {
+            "label": "Offers",
+            "cover": "asset:@/assets/11.png"
+          },
+          {
+            "label": "What We Have",
+            "cover": "asset:@/assets/logo_orvellasalon.PNG"
+          }
+        ],
+        "posts": [
+          {
+            "type": "image",
+            "src": "asset:@/assets/7.png",
+            "caption": "Quiet luxury, every visit."
+          },
+          {
+            "type": "video",
+            "src": "asset:@/assets/WhatsApp Video 2026-06-29 at 11.33.31 AM.mp4",
+            "poster": "asset:@/assets/11.png",
+            "caption": "Bridal transformation in motion ✨"
+          },
+          {
+            "type": "image",
+            "src": "asset:@/assets/8.png",
+            "caption": "Gilded glow."
+          },
+          {
+            "type": "image",
+            "src": "asset:@/assets/9.png",
+            "caption": "Polished to perfection."
+          },
+          {
+            "type": "video",
+            "src": "asset:@/assets/WhatsApp Video 2026-06-29 at 11.33.31 AM (1).mp4",
+            "poster": "asset:@/assets/8.png",
+            "caption": "Step inside the Orvella experience 💛"
+          },
+          {
+            "type": "image",
+            "src": "asset:@/assets/10.png",
+            "caption": "Quiet corners."
+          },
+          {
+            "type": "image",
+            "src": "asset:@/assets/11.png",
+            "caption": "The bridal suite."
+          },
+          {
+            "type": "video",
+            "src": "asset:@/assets/gemini_generated_video_09873ed2.mp4",
+            "poster": "asset:@/assets/7.png",
+            "caption": "Where every detail is intentional."
+          },
+          {
+            "type": "image",
+            "src": "asset:@/assets/12.png",
+            "caption": "The finish."
+          }
+        ],
+        "reels": [
+          {
+            "type": "video",
+            "src": "asset:@/assets/WhatsApp Video 2026-06-29 at 11.33.31 AM.mp4",
+            "poster": "asset:@/assets/11.png",
+            "caption": "Bridal transformation in motion ✨ #orvellabride"
+          },
+          {
+            "type": "video",
+            "src": "asset:@/assets/WhatsApp Video 2026-06-29 at 11.33.31 AM (1).mp4",
+            "poster": "asset:@/assets/8.png",
+            "caption": "Step inside the Orvella experience 💛"
+          },
+          {
+            "type": "video",
+            "src": "asset:@/assets/gemini_generated_video_09873ed2.mp4",
+            "poster": "asset:@/assets/7.png",
+            "caption": "Where every detail is intentional."
+          }
+        ]
+      },
+      "media": {
+        "logoMark": "asset:@/assets/logo_orvellasalon.PNG"
+      }
+    }
+  },
+  {
+    "id": "section/home/testimonials",
+    "title": "Home · 08 · Testimonials",
+    "group": "Home",
+    "kind": "section",
+    "data": {
+      "copy": {
+        "text1": "“",
+        "text2": "Client Stories",
+        "text3": "Loved by those who ",
+        "text4": "know",
+        "text5": " the difference.",
+        "text6": "Real words from real guests — a small sample of the thousands who trust Orvella with their hair, skin, and most important days.",
+        "text7": "Verified client"
+      },
+      "avatar_images": [
+        "asset:@/assets/7.png",
+        "asset:@/assets/8.png",
+        "asset:@/assets/9.png",
+        "asset:@/assets/10.png",
+        "asset:@/assets/11.png"
+      ],
+      "stats": [
+        {
+          "value": "4.9",
+          "label": "Average rating",
+          "sub": "out of 5.0"
+        },
+        {
+          "value": "2,400+",
+          "label": "Happy clients",
+          "sub": "and counting"
+        },
+        {
+          "value": "98%",
+          "label": "Would recommend",
+          "sub": "to a friend"
+        }
+      ],
+      "testimonials": [
+        {
+          "quote": "The keratin treatment at Orvella completely transformed my hair — I had no idea it could look this smooth and healthy. The entire experience was incredibly relaxing and the results lasted months.",
+          "author": "Priya S.",
+          "service": "Keratin Treatment"
+        },
+        {
+          "quote": "I cannot say enough about the bridal team at Orvella. They understood my vision perfectly and the day-of experience was flawless.",
+          "author": "Mehak R.",
+          "service": "Bridal Package"
+        },
+        {
+          "quote": "Easily the most considered salon I've been to in Delhi. The space, the products, the people — every detail is intentional.",
+          "author": "Aanya K.",
+          "service": "Advanced Skincare"
+        },
+        {
+          "quote": "My colourist actually listened. The balayage looks expensive and grew out beautifully. Worth every visit.",
+          "author": "Ishita M.",
+          "service": "Hair Coloring"
+        },
+        {
+          "quote": "From the moment I walked in, I felt taken care of. The makeup for my engagement was exactly the soft glam I wanted.",
+          "author": "Sanya T.",
+          "service": "Makeup Artistry"
+        }
+      ]
+    }
+  },
+  {
+    "id": "section/gallery/hero",
+    "title": "Gallery · 01 · Immersive gallery",
+    "group": "Gallery",
+    "kind": "section",
+    "data": {
+      "copy": {
+        "text1": "Orvella",
+        "text2": "Orvella",
+        "text3": "The Atelier in Motion",
+        "text4": "The",
+        "text5": "Gallery",
+        "text6": "Scroll through the spaces, details, and craft of Orvella. Tap any frame to step inside."
+      },
+      "images": [
+        {
+          "image": "asset:@/assets/7.png",
+          "title": "The Lounge",
+          "year": "01 — Space",
+          "text": "A softly lit room designed around the way light moves across the day."
+        },
+        {
+          "image": "asset:@/assets/8.png",
+          "title": "Gilded Glow",
+          "year": "02 — Detail",
+          "text": "Hand-finished brass and warm light — every fixture chosen on purpose."
+        },
+        {
+          "image": "asset:@/assets/9.png",
+          "title": "Polished",
+          "year": "03 — Nails",
+          "text": "Precise, considered nail artistry that completes the whole look."
+        },
+        {
+          "image": "asset:@/assets/10.png",
+          "title": "Quiet Corners",
+          "year": "04 — Space",
+          "text": "Private nooks for the unhurried moments between transformations."
+        },
+        {
+          "image": "asset:@/assets/11.png",
+          "title": "Bridal Suite",
+          "year": "05 — Bridal",
+          "text": "A dedicated wing where a bride's morning belongs entirely to her."
+        },
+        {
+          "image": "asset:@/assets/12.png",
+          "title": "The Finish",
+          "year": "06 — Craft",
+          "text": "The last considered touch — colour, texture, and shine in balance."
+        },
+        {
+          "image": "asset:@/assets/8.png",
+          "title": "Warm Light",
+          "year": "07 — Detail",
+          "text": "Ambient layers of light tuned for calm and for camera alike."
+        },
+        {
+          "image": "asset:@/assets/7.png",
+          "title": "Stillness",
+          "year": "08 — Space",
+          "text": "Nothing loud, nothing rushed — a space that lets you exhale."
+        },
+        {
+          "image": "asset:@/assets/9.png",
+          "title": "Handwork",
+          "year": "09 — Craft",
+          "text": "Confident hands and careful listening, in every appointment."
+        }
+      ]
+    }
+  },
+  {
+    "id": "section/gallery/grid",
+    "title": "Gallery · 02 · Gallery grid",
+    "group": "Gallery",
+    "kind": "section",
+    "data": {
+      "copy": {
+        "text1": "View more",
+        "text2": "The Gallery",
+        "text3": "Step inside ",
+        "text4": "Orvella",
+        "text5": "A closer look at the spaces, details, and craft that shape every visit. Tap any frame to zoom in and explore.",
+        "text6": "Collection",
+        "text7": "Grid Zoom",
+        "text8": "Tap any frame to step inside",
+        "text9": "Welcome to",
+        "text10": "Orvella",
+        "text11": " Salon",
+        "text12": "A house of considered beauty.",
+        "text13": "Est. Lajpat Nagar",
+        "text14": "Quiet",
+        "text15": " luxury",
+        "text16": "A salon shaped entirely around you.",
+        "text17": "Our promise",
+        "text18": "Beauty, ",
+        "text19": "unhurried",
+        "text20": "Every visit considered, never rushed.",
+        "text21": "The space",
+        "text22": "The ",
+        "text23": "Atelier",
+        "text24": "Warm light, soft texture, calm.",
+        "text25": "The craft",
+        "text26": "Every detail",
+        "text27": ", intentional.",
+        "text28": "Nothing here is left to chance.",
+        "text29": "What we do",
+        "text30": "Hair, skin & ",
+        "text31": "bridal",
+        "text32": "Considered from start to finish.",
+        "text33": "Come see",
+        "text34": "Step ",
+        "text35": "inside",
+        "text36": "Tap any frame to explore.",
+        "text37": "Since day one",
+        "text38": "Made",
+        "text39": " for you",
+        "text40": "Bespoke beauty, by design.",
+        "text41": "The house of",
+        "text42": "Orvella",
+        "text43": "Luxury hair & beauty, New Delhi."
+      },
+      "images": [
+        {
+          "image": "asset:@/assets/7.png",
+          "title": "The Lounge",
+          "year": "01 — Space",
+          "text": "A softly lit room designed around the way light moves across the day."
+        },
+        {
+          "image": "asset:@/assets/8.png",
+          "title": "Gilded Glow",
+          "year": "02 — Detail",
+          "text": "Hand-finished brass and warm light — every fixture chosen on purpose."
+        },
+        {
+          "image": "asset:@/assets/9.png",
+          "title": "Polished",
+          "year": "03 — Nails",
+          "text": "Precise, considered nail artistry that completes the whole look."
+        },
+        {
+          "image": "asset:@/assets/10.png",
+          "title": "Quiet Corners",
+          "year": "04 — Space",
+          "text": "Private nooks for the unhurried moments between transformations."
+        },
+        {
+          "image": "asset:@/assets/11.png",
+          "title": "Bridal Suite",
+          "year": "05 — Bridal",
+          "text": "A dedicated wing where a bride's morning belongs entirely to her."
+        },
+        {
+          "image": "asset:@/assets/12.png",
+          "title": "The Finish",
+          "year": "06 — Craft",
+          "text": "The last considered touch — colour, texture, and shine in balance."
+        },
+        {
+          "image": "asset:@/assets/8.png",
+          "title": "Warm Light",
+          "year": "07 — Detail",
+          "text": "Ambient layers of light tuned for calm and for camera alike."
+        },
+        {
+          "image": "asset:@/assets/7.png",
+          "title": "Stillness",
+          "year": "08 — Space",
+          "text": "Nothing loud, nothing rushed — a space that lets you exhale."
+        },
+        {
+          "image": "asset:@/assets/9.png",
+          "title": "Handwork",
+          "year": "09 — Craft",
+          "text": "Confident hands and careful listening, in every appointment."
+        }
+      ]
+    }
+  },
+  {
+    "id": "section/home/atelier",
+    "title": "Home · 09 · Atelier banner",
+    "group": "Home",
+    "kind": "section",
+    "data": {
+      "eyebrow": "Orvella Salon · New Delhi",
+      "quote": "Where craft meets quiet luxury.",
+      "image": "asset:@/assets/High-end_website_hero_banner_in_202606301543.jpeg"
+    }
+  },
+  {
+    "id": "section/about/atelier",
+    "title": "About · 08 · Atelier banner",
+    "group": "About",
+    "kind": "section",
+    "data": {
+      "eyebrow": "The Orvella Story",
+      "quote": "Beauty, held with intention.",
+      "image": "asset:@/assets/High-end_website_hero_banner_in_202606301543.jpeg"
+    }
+  },
+  {
+    "id": "section/bridal/atelier",
+    "title": "Bridal · 06 · Atelier banner",
+    "group": "Bridal",
+    "kind": "section",
+    "data": {
+      "eyebrow": "Bridal Atelier",
+      "quote": "Every bride deserves her quiet morning.",
+      "image": "asset:@/assets/High-end_website_hero_banner_in_202606301543 (3).jpeg"
+    }
+  },
+  {
+    "id": "section/services/atelier",
+    "title": "Services · 03 · Atelier banner",
+    "group": "Services",
+    "kind": "section",
+    "data": {
+      "eyebrow": "Our Craft",
+      "quote": "Precision is a form of devotion.",
+      "image": "asset:@/assets/A_modern,_asymmetric_collage_banner_202606301545.jpeg"
+    }
+  },
+  {
+    "id": "section/contact/atelier",
+    "title": "Contact · 05 · Atelier banner",
+    "group": "Contact",
+    "kind": "section",
+    "data": {
+      "eyebrow": "Visit Us",
+      "quote": "Your chair is waiting.",
+      "image": "asset:@/assets/A_clean_and_minimalist_16_9_202606301546.jpeg"
+    }
+  },
+  {
+    "id": "section/gallery/atelier",
+    "title": "Gallery · 03 · Atelier banner",
+    "group": "Gallery",
+    "kind": "section",
+    "data": {
+      "eyebrow": "Orvella Salon · New Delhi",
+      "quote": "Where craft meets quiet luxury.",
+      "image": "asset:@/assets/High-end_website_hero_banner_in_202606301543.jpeg"
+    }
+  },
+  {
+    "id": "layout/footer-settings",
+    "title": "Footer & social links",
+    "group": "Footer",
+    "kind": "section",
+    "data": {
+      "brand": {
+        "logoImage": "asset:@/assets/orvella logo png.png",
+        "altText": "Orvella Salon",
+        "name": "ORVELLA",
+        "locationLine": "Est. Lajpat Nagar, New Delhi",
+        "tagline": "Prepare to Experience Luxury Like Never Before",
+        "watermark": "ORVELLA",
+        "copyrightText": "ORVELLA SALON — CRAFTED WITH INTENTION"
+      },
+      "contact": {
+        "address": "First Floor, C-48, Block C, Lajpat Nagar II, New Delhi – 110024",
+        "phone": "+91 95821 80189",
+        "whatsapp": "+91 92170 02598",
+        "email": "Orvellasalon@gmail.com"
+      },
+      "socialLinks": [
+        {
+          "label": "@orvellasalon",
+          "href": "https://www.instagram.com/orvellasalon/",
+          "enabled": true
+        }
+      ],
+      "navigation": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Services",
+          "href": "/services"
+        },
+        {
+          "label": "Bridal",
+          "href": "/bridal"
+        },
+        {
+          "label": "Gallery",
+          "href": "/gallery"
+        },
+        {
+          "label": "About",
+          "href": "/about"
+        },
+        {
+          "label": "Contact",
+          "href": "/contact"
+        }
+      ],
+      "openingHours": "Mon – Sun — 10:00 AM – 9:00 PM",
+      "headings": {
+        "explore": "Explore",
+        "contact": "Contact",
+        "follow": "Follow",
+        "hours": "Hours"
+      }
+    }
+  }
+]

@@ -1,0 +1,596 @@
+[
+  {
+    "id": "section/bridal/hero",
+    "page": "bridal",
+    "sources": [
+      {
+        "key": "copy",
+        "document": "pages/bridal",
+        "fields": [
+          "text1",
+          "text2",
+          "text3",
+          "text4",
+          "text5",
+          "text6",
+          "text7"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "section/bridal/quote",
+    "page": "bridal",
+    "sources": [
+      {
+        "key": "copy",
+        "document": "pages/bridal",
+        "fields": [
+          "text8"
+        ]
+      },
+      {
+        "key": "editorial",
+        "document": "pages/bridal/editorial",
+        "fields": null
+      }
+    ]
+  },
+  {
+    "id": "section/bridal/packages",
+    "page": "bridal",
+    "sources": [
+      {
+        "key": "copy",
+        "document": "pages/bridal",
+        "fields": [
+          "text9",
+          "text10",
+          "text11",
+          "text12",
+          "text13"
+        ]
+      },
+      {
+        "key": "items",
+        "document": "pages/bridal/PACKAGES",
+        "fields": null
+      }
+    ]
+  },
+  {
+    "id": "section/bridal/gallery",
+    "page": "bridal",
+    "sources": [
+      {
+        "key": "copy",
+        "document": "pages/bridal",
+        "fields": [
+          "text14",
+          "text15",
+          "text16"
+        ]
+      },
+      {
+        "key": "items",
+        "document": "pages/bridal/GALLERY",
+        "fields": null
+      }
+    ]
+  },
+  {
+    "id": "section/bridal/process",
+    "page": "bridal",
+    "sources": [
+      {
+        "key": "copy",
+        "document": "pages/bridal",
+        "fields": [
+          "text17",
+          "text18",
+          "text19"
+        ]
+      },
+      {
+        "key": "items",
+        "document": "pages/bridal/PROCESS",
+        "fields": null
+      }
+    ]
+  },
+  {
+    "id": "section/about/hero",
+    "page": "about",
+    "sources": [
+      {
+        "key": "copy",
+        "document": "pages/about",
+        "fields": [
+          "text1",
+          "text2",
+          "text3",
+          "text4",
+          "text5"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "section/about/story",
+    "page": "about",
+    "sources": [
+      {
+        "key": "editorial",
+        "document": "pages/about/editorial",
+        "fields": null
+      }
+    ]
+  },
+  {
+    "id": "section/about/stats",
+    "page": "about",
+    "sources": [
+      {
+        "key": "copy",
+        "document": "pages/about",
+        "fields": [
+          "text6"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "section/about/journey",
+    "page": "about",
+    "sources": [
+      {
+        "key": "copy",
+        "document": "pages/about",
+        "fields": [
+          "text7",
+          "text8",
+          "text9"
+        ]
+      },
+      {
+        "key": "items",
+        "document": "pages/about/TIMELINE",
+        "fields": null
+      }
+    ]
+  },
+  {
+    "id": "section/about/values",
+    "page": "about",
+    "sources": [
+      {
+        "key": "copy",
+        "document": "pages/about",
+        "fields": [
+          "text10"
+        ]
+      },
+      {
+        "key": "items",
+        "document": "pages/about/VALUES",
+        "fields": null
+      }
+    ]
+  },
+  {
+    "id": "section/about/team",
+    "page": "about",
+    "sources": [
+      {
+        "key": "copy",
+        "document": "pages/about",
+        "fields": [
+          "text12",
+          "text13",
+          "text14",
+          "text15"
+        ]
+      },
+      {
+        "key": "items",
+        "document": "pages/about/TEAM",
+        "fields": null
+      }
+    ]
+  },
+  {
+    "id": "section/about/interlude",
+    "page": "about",
+    "sources": [
+      {
+        "key": "copy",
+        "document": "pages/about",
+        "fields": [
+          "text11"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "section/services/hero",
+    "page": "services",
+    "sources": [
+      {
+        "key": "copy",
+        "document": "pages/services",
+        "fields": [
+          "text1",
+          "text2",
+          "text3",
+          "text4"
+        ]
+      },
+      {
+        "key": "images",
+        "document": "SERVICES_HERO_BANNERS",
+        "fields": null
+      }
+    ]
+  },
+  {
+    "id": "section/services/menu",
+    "page": "services",
+    "sources": [
+      {
+        "key": "copy",
+        "document": "pages/services",
+        "fields": [
+          "text5",
+          "text6",
+          "text7"
+        ]
+      },
+      {
+        "key": "items",
+        "document": "pages/services/CATEGORIES",
+        "fields": null
+      }
+    ]
+  },
+  {
+    "id": "section/contact/hero",
+    "page": "contact",
+    "sources": [
+      {
+        "key": "copy",
+        "document": "pages/contact",
+        "fields": [
+          "text1",
+          "text2",
+          "text3",
+          "text4",
+          "text5"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "section/contact/form",
+    "page": "contact",
+    "sources": [
+      {
+        "key": "copy",
+        "document": "pages/contact",
+        "fields": [
+          "text6",
+          "text7",
+          "text8",
+          "label9",
+          "label10",
+          "label11",
+          "placeholder12",
+          "label13",
+          "text14",
+          "text15",
+          "text16"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "section/contact/details",
+    "page": "contact",
+    "sources": [
+      {
+        "key": "copy",
+        "document": "pages/contact",
+        "fields": [
+          "text17",
+          "label18",
+          "label19",
+          "label20",
+          "label21",
+          "label22",
+          "label23",
+          "text24",
+          "text25"
+        ]
+      },
+      {
+        "key": "hours",
+        "document": "OPENING_HOURS",
+        "fields": null
+      }
+    ]
+  },
+  {
+    "id": "section/contact/map",
+    "page": "contact",
+    "sources": [
+      {
+        "key": "copy",
+        "document": "pages/contact",
+        "fields": [
+          "title26"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "section/home/hero",
+    "page": "home",
+    "sources": [
+      {
+        "key": "copy",
+        "document": "home/HeroSection",
+        "fields": null
+      },
+      {
+        "key": "media",
+        "document": "MEDIA",
+        "fields": [
+          "heroVideo",
+          "salonChandelier"
+        ],
+        "local": true
+      }
+    ]
+  },
+  {
+    "id": "section/home/intro",
+    "page": "home",
+    "sources": [
+      {
+        "key": "copy",
+        "document": "sections/AboutIntro",
+        "fields": null
+      },
+      {
+        "key": "collage",
+        "document": "sections/AboutIntro/COLLAGE",
+        "fields": null
+      },
+      {
+        "key": "slides",
+        "document": "sections/AboutIntro/SLIDES",
+        "fields": null
+      }
+    ]
+  },
+  {
+    "id": "section/home/salon",
+    "page": "home",
+    "sources": [
+      {
+        "key": "copy",
+        "document": "sections/SalonShowcase",
+        "fields": null
+      },
+      {
+        "key": "features",
+        "document": "sections/SalonShowcase/FEATURES",
+        "fields": null
+      },
+      {
+        "key": "media",
+        "document": "MEDIA",
+        "fields": [
+          "salonChandelier",
+          "salonHairProducts",
+          "salonLounge",
+          "salonMinimalLuxury",
+          "salonNailStudio",
+          "salonReel1",
+          "salonReel2",
+          "salonRelaxationLounge"
+        ],
+        "local": true
+      }
+    ]
+  },
+  {
+    "id": "section/home/services",
+    "page": "home",
+    "sources": [
+      {
+        "key": "copy",
+        "document": "home/ServicesPreview",
+        "fields": null
+      },
+      {
+        "key": "services",
+        "document": "SERVICES",
+        "fields": null
+      }
+    ]
+  },
+  {
+    "id": "section/home/quote",
+    "page": "home",
+    "sources": [
+      {
+        "key": "copy",
+        "document": "home/QuoteBreak",
+        "fields": null
+      },
+      {
+        "key": "quote",
+        "document": "home/QuoteBreak/QUOTE",
+        "fields": null
+      },
+      {
+        "key": "quote_accent",
+        "document": "home/QuoteBreak/QUOTE_ACCENT",
+        "fields": null
+      },
+      {
+        "key": "support",
+        "document": "home/QuoteBreak/SUPPORT",
+        "fields": null
+      },
+      {
+        "key": "location",
+        "document": "home/QuoteBreak/LOCATION",
+        "fields": null
+      },
+      {
+        "key": "media",
+        "document": "MEDIA",
+        "fields": [
+          "ambientReel",
+          "salonChandelier"
+        ],
+        "local": true
+      }
+    ]
+  },
+  {
+    "id": "section/home/transformations",
+    "page": "home",
+    "sources": [
+      {
+        "key": "copy",
+        "document": "home/Transformations",
+        "fields": null
+      },
+      {
+        "key": "transformations",
+        "document": "TRANSFORMATIONS",
+        "fields": null
+      }
+    ]
+  },
+  {
+    "id": "section/home/instagram",
+    "page": "home",
+    "sources": [
+      {
+        "key": "copy",
+        "document": "home/InstagramSection",
+        "fields": null
+      },
+      {
+        "key": "ig_profile",
+        "document": "IG_PROFILE",
+        "fields": null
+      },
+      {
+        "key": "media",
+        "document": "MEDIA",
+        "fields": [
+          "logoMark"
+        ],
+        "local": true
+      }
+    ]
+  },
+  {
+    "id": "section/home/testimonials",
+    "page": "home",
+    "sources": [
+      {
+        "key": "copy",
+        "document": "home/Testimonials",
+        "fields": null
+      },
+      {
+        "key": "avatar_images",
+        "document": "home/Testimonials/AVATAR_IMAGES",
+        "fields": null
+      },
+      {
+        "key": "stats",
+        "document": "home/Testimonials/STATS",
+        "fields": null
+      },
+      {
+        "key": "testimonials",
+        "document": "TESTIMONIALS",
+        "fields": null
+      }
+    ]
+  },
+  {
+    "id": "section/gallery/hero",
+    "page": "gallery",
+    "sources": [
+      {
+        "key": "copy",
+        "document": "gallery/ColumnScrollGallery",
+        "fields": null
+      },
+      {
+        "key": "images",
+        "document": "GALLERY_ITEMS",
+        "fields": null
+      }
+    ]
+  },
+  {
+    "id": "section/gallery/grid",
+    "page": "gallery",
+    "sources": [
+      {
+        "key": "copy",
+        "document": "gallery/GridZoomGallery",
+        "fields": null
+      },
+      {
+        "key": "images",
+        "document": "GALLERY_ITEMS",
+        "fields": null,
+        "local": true
+      }
+    ]
+  },
+  {
+    "id": "section/home/atelier",
+    "page": "home",
+    "sources": []
+  },
+  {
+    "id": "section/about/atelier",
+    "page": "about",
+    "sources": []
+  },
+  {
+    "id": "section/bridal/atelier",
+    "page": "bridal",
+    "sources": []
+  },
+  {
+    "id": "section/services/atelier",
+    "page": "services",
+    "sources": []
+  },
+  {
+    "id": "section/contact/atelier",
+    "page": "contact",
+    "sources": []
+  },
+  {
+    "id": "section/gallery/atelier",
+    "page": "gallery",
+    "sources": []
+  },
+  {
+    "id": "layout/footer-settings",
+    "page": "shared",
+    "sources": []
+  }
+]
